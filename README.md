@@ -1,4 +1,4 @@
-# RCTracks.io: RC tracks, clubs and races
+# RCTracks.io
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,29 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RCTracks.io: RC tracks, clubs and races is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+RCTracks.io is an online platform that aggregates and lists remote control (RC) car tracks, clubs, and races worldwide. Users can search for tracks by location, type, and scale, view detailed information, and discover upcoming events. The site supports multiple languages and provides resources such as news, glossaries, and a community hub for RC enthusiasts.
 
-**Areas:** Company
+**Areas:** RC · Tracks · Clubs · Races · Community · Hobby
 
-## RCTracks.io: RC tracks, clubs and races on APIs.io
+## RCTracks.io on APIs.io
 
-Everything profiled for RCTracks.io: RC tracks, clubs and races is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rctracks-io/](https://apis.io/providers/rctracks-io/)** — or go straight to one of the APIs or properties below.
+Everything profiled for RCTracks.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rctracks-io/](https://apis.io/providers/rctracks-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [RCTracks API](https://apis.io/apis/rctracks-io/rctracks-api/) — WordPress REST API for RCTracks.io providing posts and pages about RC tracks, clubs and races.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RCTracks.io Agentic Access](https://apis.io/agentic-access/rctracks-io/rctracks-io-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Content](https://apis.io/schemas/rctracks-io/rctracks-io-content/)
+- [SearchResult](https://apis.io/schemas/rctracks-io/rctracks-io-search-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rctracks Io Context](https://apis.io/jsonld/rctracks-io/rctracks-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RCTracks.io API Rules](https://apis.io/rules/rctracks-io/rctracks-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RCTracks.io Domain Security](https://apis.io/security/rctracks-io/rctracks-io-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://rctracks.io/)
+- [Terms of service](https://rctracks.io/legal-notice/)
+- [Privacy policy](https://rctracks.io/privacy-policy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/rctracks-io/](https://apis.io/providers/rctracks-io/).
+**Kin Score 1.5** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 1.1** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 2.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rctracks-io/](https://apis.io/providers/rctracks-io/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RCTracks.io: RC tracks, clubs and races: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RCTracks.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
